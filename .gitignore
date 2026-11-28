@@ -1,0 +1,57 @@
+# Python Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# IDE Configuration
+.idea/
+.vscode/
+
+# Test Cache
+.pytest_cache/
+.hypothesis/
+
+# Coverage Temporary Files
+.coverage
+.coverage.*
+htmlcov/
+
+# Source Backups
+*.bak
+*.backup
+*.tmp
+
+# Environment Configuration
+.env
+.env.*
+!.env.example
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Runtime Databases
+/data/*.db
+/data/*.db-journal
+/data/*.db-wal
+/data/*.db-shm
+
+# Service Runtime Files
+/data/runtime/
+/data/logs/
+
+# Intermediate Coverage Reports
+/data/coverage/*
+!/data/coverage/final-*/
+!/data/coverage/final-*/**
+
+# Preserve Synthetic Datasets
+# Preserve Benchmark Results
+# Preserve End-to-End Test Reports
+# Preserve Final Coverage Reports

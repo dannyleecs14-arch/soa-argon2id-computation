@@ -1,0 +1,143 @@
+{
+  "status": "PASSED",
+  "timestamp": "20261128-221655-501845",
+  "workflow_id": "d582bcec-9965-45e6-b3f0-af0d407b8534",
+  "dataset": "data\\datasets\\argon2_medium_n100_m64_t3_p1_l32_s42.json",
+  "result_file": "data\\e2e\\cli_result_20261128-221655-501845.json",
+  "workers": 2,
+  "records": 100,
+  "execution_seconds": 8.774199899999076,
+  "verification_seconds": 9.778662100005022,
+  "metrics": {
+    "workers": 2,
+    "total_records": 100,
+    "duration_seconds": 6.152170000001206,
+    "total_hash_duration_seconds": 12.280462300004729,
+    "throughput": 16.2544,
+    "average_hash_duration_seconds": 0.122805
+  },
+  "workflow_events": [
+    {
+      "status": "CREATED",
+      "timestamp": "2026-11-28T14:16:58.455594Z",
+      "message": "Workflow created"
+    },
+    {
+      "status": "DISCOVERING",
+      "timestamp": "2026-11-28T14:16:58.456027Z",
+      "message": "Workflow entered DISCOVERING"
+    },
+    {
+      "status": "CHECKING_RESOURCES",
+      "timestamp": "2026-11-28T14:16:58.828024Z",
+      "message": "Workflow entered CHECKING_RESOURCES"
+    },
+    {
+      "status": "CREATING_JOB",
+      "timestamp": "2026-11-28T14:16:58.830413Z",
+      "message": "Workflow entered CREATING_JOB"
+    },
+    {
+      "status": "ALLOCATING",
+      "timestamp": "2026-11-28T14:16:58.841734Z",
+      "message": "Workflow entered ALLOCATING"
+    },
+    {
+      "status": "INITIALIZING",
+      "timestamp": "2026-11-28T14:16:58.855405Z",
+      "message": "Workflow entered INITIALIZING"
+    },
+    {
+      "status": "EXECUTING",
+      "timestamp": "2026-11-28T14:16:58.868910Z",
+      "message": "Workflow entered EXECUTING"
+    },
+    {
+      "status": "MONITORING",
+      "timestamp": "2026-11-28T14:16:58.870919Z",
+      "message": "Workflow entered MONITORING"
+    },
+    {
+      "status": "COLLECTING",
+      "timestamp": "2026-11-28T14:17:05.959726Z",
+      "message": "Workflow entered COLLECTING"
+    },
+    {
+      "status": "RELEASING",
+      "timestamp": "2026-11-28T14:17:05.964296Z",
+      "message": "Workflow entered RELEASING"
+    },
+    {
+      "status": "COMPLETED",
+      "timestamp": "2026-11-28T14:17:05.964476Z",
+      "message": "Workflow entered COMPLETED"
+    }
+  ],
+  "initial_resources": {
+    "total_workers": 2,
+    "allocated_workers": 0,
+    "total_cpu_threads": 8,
+    "allocated_cpu_threads": 0,
+    "total_memory_bytes": 2147483648,
+    "allocated_memory_bytes": 0,
+    "available_workers": 2,
+    "utilization_percent": 0.0,
+    "available_cpu_threads": 8,
+    "cpu_utilization_percent": 0.0,
+    "available_memory_bytes": 2147483648,
+    "memory_utilization_percent": 0.0
+  },
+  "final_resources": {
+    "total_workers": 2,
+    "allocated_workers": 0,
+    "total_cpu_threads": 8,
+    "allocated_cpu_threads": 0,
+    "total_memory_bytes": 2147483648,
+    "allocated_memory_bytes": 0,
+    "available_workers": 2,
+    "utilization_percent": 0.0,
+    "available_cpu_threads": 8,
+    "cpu_utilization_percent": 0.0,
+    "available_memory_bytes": 2147483648,
+    "memory_utilization_percent": 0.0
+  },
+  "passed_checks": 36,
+  "checks": [
+    "ServiceRegistry is UP",
+    "ResourceManager is UP",
+    "VectorProc is UP",
+    "Setup is UP",
+    "Initial worker allocations are empty",
+    "Required workers are available",
+    "CLI health exit code is zero",
+    "CLI services exit code is zero",
+    "CLI resources exit code is zero",
+    "Dataset contains 100 valid records",
+    "CLI run exit code is zero",
+    "CLI created computation result file",
+    "Workflow completed",
+    "No compensation required",
+    "Computing resources released",
+    "Remote job identity matches",
+    "Real Argon2id result received",
+    "Computation configuration matches dataset",
+    "Worker count matches",
+    "Record count matches",
+    "All hash results received",
+    "Complete workflow lifecycle verified",
+    "Record identity and order match dataset",
+    "Every Argon2id hash independently verified",
+    "CLI status exit code is zero",
+    "CLI returned correct workflow identity",
+    "CLI returned completed workflow",
+    "CLI list exit code is zero",
+    "Completed workflow appears in CLI list",
+    "CLI watch exit code is zero",
+    "CLI result exit code is zero",
+    "Retrieved result matches saved result",
+    "allocated_workers returned to zero",
+    "allocated_cpu_threads returned to zero",
+    "allocated_memory_bytes returned to zero",
+    "Resource allocation table is empty"
+  ]
+}

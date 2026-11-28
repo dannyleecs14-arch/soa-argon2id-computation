@@ -1,0 +1,746 @@
+{
+  "status": "PASSED",
+  "timestamp": "20261128-225007-182519",
+  "workflow_id": "e6a02851-c8e4-4b86-bc73-02ff1d1433a2",
+  "job_id": "ac91d897-07cf-4b3e-9d3d-92f1d6e3bf5c",
+  "records": 100,
+  "workers": 2,
+  "memory_cost_mib": 256,
+  "workflow_timeout_seconds": 5.0,
+  "execution_seconds": 76.982731899996,
+  "verification_seconds": 49.835459800000535,
+  "workflow": {
+    "workflow_id": "e6a02851-c8e4-4b86-bc73-02ff1d1433a2",
+    "status": "FAILED",
+    "workers": 2,
+    "total_records": 100,
+    "config": {
+      "time_cost": 3,
+      "memory_cost": 262144,
+      "parallelism": 1,
+      "hash_len": 32,
+      "salt_len": 16
+    },
+    "job_id": "ac91d897-07cf-4b3e-9d3d-92f1d6e3bf5c",
+    "services": {
+      "registry_url": "http://127.0.0.1:8001/",
+      "vector_proc_url": "http://127.0.0.1:8002/",
+      "resource_manager_url": "http://127.0.0.1:8003/"
+    },
+    "created_at": "2026-11-28T14:48:50.403484Z",
+    "updated_at": "2026-11-28T14:49:17.316434Z",
+    "started_at": "2026-11-28T14:48:50.403997Z",
+    "finished_at": "2026-11-28T14:48:55.407746Z",
+    "compensation_status": "COMPLETED",
+    "error_message": "Workflow deadline exceeded",
+    "events": [
+      {
+        "status": "CREATED",
+        "timestamp": "2026-11-28T14:48:50.403484Z",
+        "message": "Workflow created"
+      },
+      {
+        "status": "DISCOVERING",
+        "timestamp": "2026-11-28T14:48:50.403997Z",
+        "message": "Workflow entered DISCOVERING"
+      },
+      {
+        "status": "CHECKING_RESOURCES",
+        "timestamp": "2026-11-28T14:48:50.942157Z",
+        "message": "Workflow entered CHECKING_RESOURCES"
+      },
+      {
+        "status": "CREATING_JOB",
+        "timestamp": "2026-11-28T14:48:50.947787Z",
+        "message": "Workflow entered CREATING_JOB"
+      },
+      {
+        "status": "ALLOCATING",
+        "timestamp": "2026-11-28T14:48:50.961606Z",
+        "message": "Workflow entered ALLOCATING"
+      },
+      {
+        "status": "INITIALIZING",
+        "timestamp": "2026-11-28T14:48:50.978058Z",
+        "message": "Workflow entered INITIALIZING"
+      },
+      {
+        "status": "EXECUTING",
+        "timestamp": "2026-11-28T14:48:50.991822Z",
+        "message": "Workflow entered EXECUTING"
+      },
+      {
+        "status": "MONITORING",
+        "timestamp": "2026-11-28T14:48:50.993671Z",
+        "message": "Workflow entered MONITORING"
+      },
+      {
+        "status": "FAILED",
+        "timestamp": "2026-11-28T14:48:55.407746Z",
+        "message": "Workflow entered FAILED"
+      },
+      {
+        "status": "FAILED",
+        "timestamp": "2026-11-28T14:48:55.411918Z",
+        "message": "Remote computation is still running"
+      },
+      {
+        "status": "FAILED",
+        "timestamp": "2026-11-28T14:48:55.585330Z",
+        "message": "Retrying resource reconciliation"
+      },
+      {
+        "status": "FAILED",
+        "timestamp": "2026-11-28T14:48:55.815717Z",
+        "message": "Remote computation is still running"
+      },
+      {
+        "status": "FAILED",
+        "timestamp": "2026-11-28T14:49:17.135205Z",
+        "message": "Retrying resource reconciliation"
+      },
+      {
+        "status": "FAILED",
+        "timestamp": "2026-11-28T14:49:17.316434Z",
+        "message": "Remote job reconciled and resources released"
+      }
+    ]
+  },
+  "remote_job": {
+    "job_id": "ac91d897-07cf-4b3e-9d3d-92f1d6e3bf5c",
+    "status": "COMPLETED",
+    "workers": 2,
+    "total_records": 100,
+    "config": {
+      "time_cost": 3,
+      "memory_cost": 262144,
+      "parallelism": 1,
+      "hash_len": 32,
+      "salt_len": 16
+    },
+    "created_at": "2026-11-28T14:48:50.949575Z",
+    "updated_at": "2026-11-28T14:49:16.635555Z",
+    "started_at": "2026-11-28T14:48:50.997677Z",
+    "finished_at": "2026-11-28T14:49:16.608101Z",
+    "allocation_id": "590ff66a-11ed-4980-82a2-ad1b74a1c5ea",
+    "resources_allocated": false,
+    "error_message": null
+  },
+  "metrics": {
+    "workers": 2,
+    "total_records": 100,
+    "duration_seconds": 25.60033790000307,
+    "total_hash_duration_seconds": 51.144915199954994,
+    "throughput": 3.9062,
+    "average_hash_duration_seconds": 0.511449
+  },
+  "initial_resources": {
+    "total_workers": 2,
+    "allocated_workers": 0,
+    "total_cpu_threads": 8,
+    "allocated_cpu_threads": 0,
+    "total_memory_bytes": 2147483648,
+    "allocated_memory_bytes": 0,
+    "available_workers": 2,
+    "utilization_percent": 0.0,
+    "available_cpu_threads": 8,
+    "cpu_utilization_percent": 0.0,
+    "available_memory_bytes": 2147483648,
+    "memory_utilization_percent": 0.0
+  },
+  "final_resources": {
+    "total_workers": 2,
+    "allocated_workers": 0,
+    "total_cpu_threads": 8,
+    "allocated_cpu_threads": 0,
+    "total_memory_bytes": 2147483648,
+    "allocated_memory_bytes": 0,
+    "available_workers": 2,
+    "utilization_percent": 0.0,
+    "available_cpu_threads": 8,
+    "cpu_utilization_percent": 0.0,
+    "available_memory_bytes": 2147483648,
+    "memory_utilization_percent": 0.0
+  },
+  "samples": [
+    {
+      "elapsed_seconds": 0.33364679999795044,
+      "workflow_status": "DISCOVERING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": null,
+      "allocated_workers": 0,
+      "allocated_memory_bytes": 0
+    },
+    {
+      "elapsed_seconds": 0.7467266999956337,
+      "workflow_status": "CHECKING_RESOURCES",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": null,
+      "allocated_workers": 0,
+      "allocated_memory_bytes": 0
+    },
+    {
+      "elapsed_seconds": 1.0053884999942966,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 1.0126790999929653,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 1.2714229999983218,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 1.5291780999978073,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 1.7860870999938925,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 2.042572199999995,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 2.2989285999938147,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 2.5558462999979383,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 2.812358699993638,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 3.0736166999995476,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 3.3303640999947675,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 3.5862381999977515,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 3.8428390999979456,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 4.1009070000000065,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 4.357224599996698,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 4.613692099999753,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 4.8706421999959275,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 5.1269587999995565,
+      "workflow_status": "MONITORING",
+      "compensation_status": "NOT_REQUIRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 5.3835642999983975,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 5.627865599999495,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 6.134434799998417,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 6.64142179999908,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 7.149288399996294,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 7.657070299996121,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 8.16325639999559,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 8.671552699997847,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 9.179263699996227,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 9.685616999995545,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 10.192063499998767,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 10.699175199995807,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 11.205579199995555,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 11.711726499997894,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 12.218134799994004,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 12.725457999993523,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 13.23206649999338,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 13.738930099993013,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 14.245157899997139,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 14.751405999995768,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 15.257562499995402,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 15.76380529999733,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 16.270370299993374,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 16.777400999999372,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 17.285188499998185,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 17.791784499997448,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 18.299047900000005,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 18.80588689999422,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 19.31217569999717,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 19.818852099997457,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 20.32554579999851,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 20.833320799996727,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 21.339969199994812,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 21.846117099994444,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 22.352806999995664,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 22.86030409999512,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 23.36806319999596,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 23.87495079999644,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 24.38201989999652,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 24.888494699996954,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 25.39646919999359,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 25.90396519999922,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "RUNNING",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 26.427788899993175,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "COMPLETED",
+      "allocated_workers": 2,
+      "allocated_memory_bytes": 536870912
+    },
+    {
+      "elapsed_seconds": 26.932833099999698,
+      "workflow_status": "FAILED",
+      "compensation_status": "DEFERRED",
+      "job_status": "COMPLETED",
+      "allocated_workers": 0,
+      "allocated_memory_bytes": 0
+    }
+  ],
+  "passed_checks": 64,
+  "checks": [
+    "ServiceRegistry is UP",
+    "ResourceManager is UP",
+    "VectorProc is UP",
+    "Setup is UP",
+    "allocated_workers is zero",
+    "allocated_cpu_threads is zero",
+    "allocated_memory_bytes is zero",
+    "Allocation table is empty",
+    "Required worker capacity available",
+    "Required CPU capacity available",
+    "Required memory capacity available",
+    "No existing running remote jobs",
+    "Setup returned HTTP 202",
+    "Workflow accepted",
+    "Workflow status URL is valid",
+    "Running job retains worker slots",
+    "Running job retains memory reservation",
+    "Real remote RUNNING state observed",
+    "Setup workflow failed as expected",
+    "Failure reason is workflow timeout",
+    "Compensation safely deferred",
+    "Remote job identity preserved",
+    "Remote computation continues after timeout",
+    "Remote job still owns its resources",
+    "Workers were not prematurely released",
+    "CPU reservation remains intact",
+    "Memory was not prematurely released",
+    "Compensation returned HTTP 200",
+    "Workflow remains FAILED",
+    "Compensation remains deferred",
+    "Compensation did not terminate computation",
+    "Compensation preserved worker allocation",
+    "Remote computation completed successfully",
+    "Remote job released its resources",
+    "Original workflow failure preserved",
+    "allocated_workers is zero",
+    "allocated_cpu_threads is zero",
+    "allocated_memory_bytes is zero",
+    "Allocation table is empty",
+    "Compensation returned HTTP 200",
+    "Original workflow remains FAILED",
+    "Deferred compensation completed",
+    "Remote job identity preserved",
+    "Original failure reason preserved",
+    "Failed workflow does not expose completed result",
+    "Remote result contains real Argon2id hashes",
+    "All remote computation results preserved",
+    "Remote computation configuration matches",
+    "Remote worker count matches",
+    "Remote record count matches",
+    "Record identities and order match",
+    "Every remote Argon2id hash verified",
+    "Completed compensation cannot be repeated",
+    "allocated_workers is zero",
+    "allocated_cpu_threads is zero",
+    "allocated_memory_bytes is zero",
+    "Allocation table is empty",
+    "Final workflow status is FAILED",
+    "Final compensation status is COMPLETED",
+    "Final remote job status is COMPLETED",
+    "ServiceRegistry remains UP",
+    "ResourceManager remains UP",
+    "VectorProc remains UP",
+    "Setup remains UP"
+  ]
+}

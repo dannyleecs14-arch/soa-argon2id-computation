@@ -1,0 +1,163 @@
+{
+  "algorithm": "argon2id",
+  "started_at": "2026-11-28T08:11:17.837879+00:00",
+  "finished_at": "2026-11-28T08:13:33.247071+00:00",
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "python_version": "3.14.0",
+    "physical_cores": 20,
+    "logical_cores": 28,
+    "memory_total_bytes": 68448129024,
+    "memory_available_bytes": 49062400000
+  },
+  "config": {
+    "time_cost": 3,
+    "memory_cost": 262144,
+    "parallelism": 1,
+    "hash_len": 32,
+    "salt_len": 16
+  },
+  "record_count": 112,
+  "seed": 42,
+  "results": [
+    {
+      "workers": 1,
+      "total_records": 112,
+      "duration_seconds": 57.21773810000013,
+      "throughput": 1.9574349444617374,
+      "total_hash_duration_seconds": 57.20740939996904,
+      "average_hash_duration_seconds": 0.5107804410711522,
+      "estimated_working_memory_bytes": 268435456,
+      "resources": {
+        "sample_interval_seconds": 0.1,
+        "sample_count": 524,
+        "average_cpu_percent": 3.3449086695747,
+        "peak_cpu_percent": 4.582142857142857,
+        "baseline_rss_bytes": 39899136,
+        "peak_rss_bytes": 308596736,
+        "peak_rss_increase_bytes": 268697600,
+        "minimum_available_memory_bytes": 48500355072
+      },
+      "order_verified": true,
+      "verified_hashes": 3,
+      "speedup": 1.0,
+      "efficiency_percent": 100.0
+    },
+    {
+      "workers": 2,
+      "total_records": 112,
+      "duration_seconds": 29.260211799999524,
+      "throughput": 3.8277234890009177,
+      "total_hash_duration_seconds": 58.47172159999536,
+      "average_hash_duration_seconds": 0.5220689428571015,
+      "estimated_working_memory_bytes": 536870912,
+      "resources": {
+        "sample_interval_seconds": 0.1,
+        "sample_count": 268,
+        "average_cpu_percent": 6.88320895522388,
+        "peak_cpu_percent": 8.107142857142858,
+        "baseline_rss_bytes": 40095744,
+        "peak_rss_bytes": 577044480,
+        "peak_rss_increase_bytes": 536948736,
+        "minimum_available_memory_bytes": 48359886848
+      },
+      "order_verified": true,
+      "verified_hashes": 3,
+      "speedup": 1.9554792867220825,
+      "efficiency_percent": 97.77396433610413
+    },
+    {
+      "workers": 4,
+      "total_records": 112,
+      "duration_seconds": 14.484682199999952,
+      "throughput": 7.732306339451505,
+      "total_hash_duration_seconds": 57.75982339998882,
+      "average_hash_duration_seconds": 0.5157127089284715,
+      "estimated_working_memory_bytes": 1073741824,
+      "resources": {
+        "sample_interval_seconds": 0.1,
+        "sample_count": 133,
+        "average_cpu_percent": 14.075349087003222,
+        "peak_cpu_percent": 15.514285714285714,
+        "baseline_rss_bytes": 40062976,
+        "peak_rss_bytes": 1114017792,
+        "peak_rss_increase_bytes": 1073954816,
+        "minimum_available_memory_bytes": 47702839296
+      },
+      "order_verified": true,
+      "verified_hashes": 3,
+      "speedup": 3.9502239199973834,
+      "efficiency_percent": 98.75559799993458
+    },
+    {
+      "workers": 8,
+      "total_records": 112,
+      "duration_seconds": 7.154348800002481,
+      "throughput": 15.654814034222257,
+      "total_hash_duration_seconds": 56.87357910000719,
+      "average_hash_duration_seconds": 0.5077998133929214,
+      "estimated_working_memory_bytes": 2147483648,
+      "resources": {
+        "sample_interval_seconds": 0.1,
+        "sample_count": 66,
+        "average_cpu_percent": 28.13814935064935,
+        "peak_cpu_percent": 31.660714285714285,
+        "baseline_rss_bytes": 40091648,
+        "peak_rss_bytes": 2187948032,
+        "peak_rss_increase_bytes": 2147856384,
+        "minimum_available_memory_bytes": 46720479232
+      },
+      "order_verified": true,
+      "verified_hashes": 3,
+      "speedup": 7.997616512627997,
+      "efficiency_percent": 99.97020640784996
+    },
+    {
+      "workers": 16,
+      "total_records": 112,
+      "duration_seconds": 6.940467699998408,
+      "throughput": 16.137241010433016,
+      "total_hash_duration_seconds": 106.38801329996568,
+      "average_hash_duration_seconds": 0.9498929758925507,
+      "estimated_working_memory_bytes": 4294967296,
+      "resources": {
+        "sample_interval_seconds": 0.1,
+        "sample_count": 63,
+        "average_cpu_percent": 40.989285714285714,
+        "peak_cpu_percent": 46.160714285714285,
+        "baseline_rss_bytes": 40144896,
+        "peak_rss_bytes": 4335796224,
+        "peak_rss_increase_bytes": 4295651328,
+        "minimum_available_memory_bytes": 44179714048
+      },
+      "order_verified": true,
+      "verified_hashes": 3,
+      "speedup": 8.244075265995873,
+      "efficiency_percent": 51.525470412474206
+    },
+    {
+      "workers": 28,
+      "total_records": 112,
+      "duration_seconds": 6.813751599998795,
+      "throughput": 16.437347084977358,
+      "total_hash_duration_seconds": 178.7067595000044,
+      "average_hash_duration_seconds": 1.595596066964325,
+      "estimated_working_memory_bytes": 7516192768,
+      "resources": {
+        "sample_interval_seconds": 0.1,
+        "sample_count": 61,
+        "average_cpu_percent": 41.40725995316159,
+        "peak_cpu_percent": 47.721428571428575,
+        "baseline_rss_bytes": 40284160,
+        "peak_rss_bytes": 7557595136,
+        "peak_rss_increase_bytes": 7517310976,
+        "minimum_available_memory_bytes": 40738623488
+      },
+      "order_verified": true,
+      "verified_hashes": 3,
+      "speedup": 8.397391255062812,
+      "efficiency_percent": 29.99068305379576
+    }
+  ]
+}

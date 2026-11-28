@@ -1,0 +1,204 @@
+{
+  "algorithm": "argon2id",
+  "started_at": "2026-11-28T08:03:22.150295+00:00",
+  "finished_at": "2026-11-28T08:03:30.185241+00:00",
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "python_version": "3.14.0",
+    "argon2_version": "25.1.0",
+    "physical_cores": 20,
+    "logical_cores": 28,
+    "memory_total_bytes": 68448129024,
+    "memory_available_bytes": 49311465472
+  },
+  "warmup_rounds": 1,
+  "benchmark_rounds": 10,
+  "results": [
+    {
+      "memory_mib": 8,
+      "config": {
+        "time_cost": 3,
+        "memory_cost": 8192,
+        "parallelism": 1,
+        "hash_len": 32,
+        "salt_len": 16
+      },
+      "rounds": 10,
+      "durations_seconds": [
+        0.008873999999195803,
+        0.009083400000235997,
+        0.00935140000001411,
+        0.009424100000614999,
+        0.008674100001371698,
+        0.009288699999160599,
+        0.008861199999955716,
+        0.009084799999982351,
+        0.009231599997292506,
+        0.009143499999481719
+      ],
+      "minimum_seconds": 0.008674100001371698,
+      "maximum_seconds": 0.009424100000614999,
+      "mean_seconds": 0.00910167999973055,
+      "median_seconds": 0.009114149999732035,
+      "stddev_seconds": 0.00023875414936457896,
+      "total_duration_seconds": 0.0910167999973055,
+      "throughput": 109.86982623313547,
+      "estimated_dataset_sizes": {
+        "10": 1099,
+        "30": 3297,
+        "60": 6593,
+        "120": 13185
+      },
+      "verified": true
+    },
+    {
+      "memory_mib": 32,
+      "config": {
+        "time_cost": 3,
+        "memory_cost": 32768,
+        "parallelism": 1,
+        "hash_len": 32,
+        "salt_len": 16
+      },
+      "rounds": 10,
+      "durations_seconds": [
+        0.04081479999877047,
+        0.041478600000118604,
+        0.03833370000211289,
+        0.039745699999912176,
+        0.03999669999757316,
+        0.04023270000107004,
+        0.039322900000115624,
+        0.03931979999833857,
+        0.04201420000026701,
+        0.03954929999963497
+      ],
+      "minimum_seconds": 0.03833370000211289,
+      "maximum_seconds": 0.04201420000026701,
+      "mean_seconds": 0.040080839999791354,
+      "median_seconds": 0.03987119999874267,
+      "stddev_seconds": 0.001098557583566843,
+      "total_duration_seconds": 0.4008083999979135,
+      "throughput": 24.949576905204722,
+      "estimated_dataset_sizes": {
+        "10": 250,
+        "30": 749,
+        "60": 1497,
+        "120": 2994
+      },
+      "verified": true
+    },
+    {
+      "memory_mib": 64,
+      "config": {
+        "time_cost": 3,
+        "memory_cost": 65536,
+        "parallelism": 1,
+        "hash_len": 32,
+        "salt_len": 16
+      },
+      "rounds": 10,
+      "durations_seconds": [
+        0.0845554000006814,
+        0.08532319999721949,
+        0.08617539999977453,
+        0.08151680000082706,
+        0.08274670000173501,
+        0.08175349999874015,
+        0.08324440000069444,
+        0.08341029999792227,
+        0.08363169999938691,
+        0.08591230000092764
+      ],
+      "minimum_seconds": 0.08151680000082706,
+      "maximum_seconds": 0.08617539999977453,
+      "mean_seconds": 0.08382696999979089,
+      "median_seconds": 0.08352099999865459,
+      "stddev_seconds": 0.0016325616461152373,
+      "total_duration_seconds": 0.8382696999979089,
+      "throughput": 11.92933491455667,
+      "estimated_dataset_sizes": {
+        "10": 120,
+        "30": 358,
+        "60": 716,
+        "120": 1432
+      },
+      "verified": true
+    },
+    {
+      "memory_mib": 128,
+      "config": {
+        "time_cost": 3,
+        "memory_cost": 131072,
+        "parallelism": 1,
+        "hash_len": 32,
+        "salt_len": 16
+      },
+      "rounds": 10,
+      "durations_seconds": [
+        0.17930320000232314,
+        0.18419530000028317,
+        0.17604989999745158,
+        0.17535419999694568,
+        0.17352559999926598,
+        0.17573520000223652,
+        0.1740142000016931,
+        0.1725403999989794,
+        0.1719338999973843,
+        0.17270320000170614
+      ],
+      "minimum_seconds": 0.1719338999973843,
+      "maximum_seconds": 0.18419530000028317,
+      "mean_seconds": 0.1755355099998269,
+      "median_seconds": 0.1746841999993194,
+      "stddev_seconds": 0.003739328193730924,
+      "total_duration_seconds": 1.755355099998269,
+      "throughput": 5.696853018520219,
+      "estimated_dataset_sizes": {
+        "10": 57,
+        "30": 171,
+        "60": 342,
+        "120": 684
+      },
+      "verified": true
+    },
+    {
+      "memory_mib": 256,
+      "config": {
+        "time_cost": 3,
+        "memory_cost": 262144,
+        "parallelism": 1,
+        "hash_len": 32,
+        "salt_len": 16
+      },
+      "rounds": 10,
+      "durations_seconds": [
+        0.36114960000122664,
+        0.35570629999710945,
+        0.35362829999940004,
+        0.3487941999992472,
+        0.3500932000024477,
+        0.35891699999774573,
+        0.3749991000004229,
+        0.3492729999998119,
+        0.34829079999690293,
+        0.3717045000012149
+      ],
+      "minimum_seconds": 0.34829079999690293,
+      "maximum_seconds": 0.3749991000004229,
+      "mean_seconds": 0.3572555999995529,
+      "median_seconds": 0.35466729999825475,
+      "stddev_seconds": 0.009568864038128485,
+      "total_duration_seconds": 3.5725559999955294,
+      "throughput": 2.799116374946261,
+      "estimated_dataset_sizes": {
+        "10": 28,
+        "30": 84,
+        "60": 168,
+        "120": 336
+      },
+      "verified": true
+    }
+  ]
+}

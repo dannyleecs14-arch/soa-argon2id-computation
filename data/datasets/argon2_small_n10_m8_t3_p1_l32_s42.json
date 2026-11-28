@@ -1,0 +1,51 @@
+{
+  "config": {
+    "time_cost": 3,
+    "memory_cost": 8192,
+    "parallelism": 1,
+    "hash_len": 32,
+    "salt_len": 16
+  },
+  "records": [
+    {
+      "record_id": "record-000001",
+      "password": "8czu(\"@iNcuVcs9Zu3/a.$Fo`Fij<4.'"
+    },
+    {
+      "record_id": "record-000002",
+      "password": "Y|JZ:6>2%evBhvjA7IItz_85q'pJ~80#"
+    },
+    {
+      "record_id": "record-000003",
+      "password": "<+vdDzt_?D9L\\Ryx0y2[Lu~Viek6-NfJ"
+    },
+    {
+      "record_id": "record-000004",
+      "password": "~X|=b&#Yz8kOQ`?yVq\\>C85o*Y,XaEb^"
+    },
+    {
+      "record_id": "record-000005",
+      "password": "?;Cf?`iTg**mSZy?NtY'sD~9PWlvF3vu"
+    },
+    {
+      "record_id": "record-000006",
+      "password": "g7v\\=gw!um^1S,.rjONR'\"}jLF=xrQNA"
+    },
+    {
+      "record_id": "record-000007",
+      "password": "x]P=Ze~;|^<pTuLfJ}y,QN`~0&oB|2Y)"
+    },
+    {
+      "record_id": "record-000008",
+      "password": "f2V=o{hr3\"wl@x36N2X^t&wL\"CD)gR~~"
+    },
+    {
+      "record_id": "record-000009",
+      "password": "guy^??Io;%5}9a/C!_mkk0z4&t7yT\\<i"
+    },
+    {
+      "record_id": "record-000010",
+      "password": "NAa+7y(ZOah@[Z;2nlC[-=[txj,@M6o^"
+    }
+  ]
+}

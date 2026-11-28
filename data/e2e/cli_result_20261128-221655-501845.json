@@ -1,0 +1,610 @@
+{
+  "workflow": {
+    "workflow_id": "d582bcec-9965-45e6-b3f0-af0d407b8534",
+    "status": "COMPLETED",
+    "workers": 2,
+    "total_records": 100,
+    "config": {
+      "time_cost": 3,
+      "memory_cost": 65536,
+      "parallelism": 1,
+      "hash_len": 32,
+      "salt_len": 16
+    },
+    "job_id": "89605645-f448-4fdc-891c-d82181914545",
+    "services": {
+      "registry_url": "http://127.0.0.1:8001/",
+      "vector_proc_url": "http://127.0.0.1:8002/",
+      "resource_manager_url": "http://127.0.0.1:8003/"
+    },
+    "created_at": "2026-11-28T14:16:58.455594Z",
+    "updated_at": "2026-11-28T14:17:05.964476Z",
+    "started_at": "2026-11-28T14:16:58.456027Z",
+    "finished_at": "2026-11-28T14:17:05.964476Z",
+    "compensation_status": "NOT_REQUIRED",
+    "error_message": null,
+    "events": [
+      {
+        "status": "CREATED",
+        "timestamp": "2026-11-28T14:16:58.455594Z",
+        "message": "Workflow created"
+      },
+      {
+        "status": "DISCOVERING",
+        "timestamp": "2026-11-28T14:16:58.456027Z",
+        "message": "Workflow entered DISCOVERING"
+      },
+      {
+        "status": "CHECKING_RESOURCES",
+        "timestamp": "2026-11-28T14:16:58.828024Z",
+        "message": "Workflow entered CHECKING_RESOURCES"
+      },
+      {
+        "status": "CREATING_JOB",
+        "timestamp": "2026-11-28T14:16:58.830413Z",
+        "message": "Workflow entered CREATING_JOB"
+      },
+      {
+        "status": "ALLOCATING",
+        "timestamp": "2026-11-28T14:16:58.841734Z",
+        "message": "Workflow entered ALLOCATING"
+      },
+      {
+        "status": "INITIALIZING",
+        "timestamp": "2026-11-28T14:16:58.855405Z",
+        "message": "Workflow entered INITIALIZING"
+      },
+      {
+        "status": "EXECUTING",
+        "timestamp": "2026-11-28T14:16:58.868910Z",
+        "message": "Workflow entered EXECUTING"
+      },
+      {
+        "status": "MONITORING",
+        "timestamp": "2026-11-28T14:16:58.870919Z",
+        "message": "Workflow entered MONITORING"
+      },
+      {
+        "status": "COLLECTING",
+        "timestamp": "2026-11-28T14:17:05.959726Z",
+        "message": "Workflow entered COLLECTING"
+      },
+      {
+        "status": "RELEASING",
+        "timestamp": "2026-11-28T14:17:05.964296Z",
+        "message": "Workflow entered RELEASING"
+      },
+      {
+        "status": "COMPLETED",
+        "timestamp": "2026-11-28T14:17:05.964476Z",
+        "message": "Workflow entered COMPLETED"
+      }
+    ]
+  },
+  "job_result": {
+    "job_id": "89605645-f448-4fdc-891c-d82181914545",
+    "result": {
+      "algorithm": "argon2id",
+      "config": {
+        "time_cost": 3,
+        "memory_cost": 65536,
+        "parallelism": 1,
+        "hash_len": 32,
+        "salt_len": 16
+      },
+      "results": [
+        {
+          "record_id": "record-000001",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$vYk5v9kkOYIfT6iv6bpekw$0TxqmhrBxBzJmhbMCQSC3BEfo1pK1aQsBTq4PE4jOGQ",
+          "duration_seconds": 0.11727709999831859
+        },
+        {
+          "record_id": "record-000002",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$A0kZVTtjqBKumWcNt34BnQ$BMwivXP8+IacTLaJ6e8QW4aO7hDG9H5NoXByMxzplTQ",
+          "duration_seconds": 0.1177183999971021
+        },
+        {
+          "record_id": "record-000003",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$DnBsTM79o5SimoxKxEX2UA$SpPQA9S3/E0tDTmMmA2S82DG+m4WJpbUrjIdEA1YXeU",
+          "duration_seconds": 0.12151230000017677
+        },
+        {
+          "record_id": "record-000004",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$9W7S5oxyoahuSnNzYj9VhA$wzPYXEkY7Ejv5/Hp4gP7G3+vpHFCjBTIB6GKrBkWiIw",
+          "duration_seconds": 0.12130099999922095
+        },
+        {
+          "record_id": "record-000005",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$wYkufasAGHXWaepFKsZYgQ$3Xd9cVCp3LQf3Z8VGPjHspBHPLmzcIpfxvbeD6A83x0",
+          "duration_seconds": 0.1208145999989938
+        },
+        {
+          "record_id": "record-000006",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$xpZKa00XBbccTKzfPRGSuA$HsP0be5WalqpnwF65E5nbIiraA0vmJfp4VdMmZi2rZo",
+          "duration_seconds": 0.1215611999941757
+        },
+        {
+          "record_id": "record-000007",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$ScKh+3nJhBJQiV933Cqxvw$+OsuqlvjmVdi476uH8rJMoeiPAWB4OD52tby9UE7bk8",
+          "duration_seconds": 0.1198383000009926
+        },
+        {
+          "record_id": "record-000008",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$ZiRWIKvIflcl9xfUHUhP2A$4iKezX75g4Gs/V7s06wz++0h8v5+q53mzboQzSELvCA",
+          "duration_seconds": 0.11819590000231983
+        },
+        {
+          "record_id": "record-000009",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$KKU0GXQ6Vp/66vOwnR1xyg$+t/2fyhahy8IcISeQU93PonGu6+mWjCXDLDFjJ3wEM0",
+          "duration_seconds": 0.13142350000271108
+        },
+        {
+          "record_id": "record-000010",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$S5OAzGg56lfKo1KRn12YwQ$gqNTL0GDDMz+DWwkPOQuAQM+pzNApq4v+U/5QprmSl4",
+          "duration_seconds": 0.12521449999621836
+        },
+        {
+          "record_id": "record-000011",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$ZCluJiSFr/230adJ/9ehqg$bjyuuNVVthsSSXi3xDgV+f5JGC2gqn9x+EsRJUaFQ4Q",
+          "duration_seconds": 0.1213424000015948
+        },
+        {
+          "record_id": "record-000012",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$iMArhefj9Ld1DisITg0SDA$96S7H5cxAhFNni/D86YdX08CoKn0KjC0JYI8ZytqB0M",
+          "duration_seconds": 0.12003270000423072
+        },
+        {
+          "record_id": "record-000013",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$a0i/QAP7KfYZQSX1bFtGxg$H1pZWGE3UCM8WojLIpvpKRddVy5YAfSypqQJ8usFGBE",
+          "duration_seconds": 0.12013459999434417
+        },
+        {
+          "record_id": "record-000014",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$IVG1SyMf++ismoq/71xx1g$OTEel1WpjD4JOv1eUOT7+BBYq9Vru8pu2DZo4Dru2QM",
+          "duration_seconds": 0.11920279999321792
+        },
+        {
+          "record_id": "record-000015",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$0gAY56EWvAxuvjmjDiwJrw$vd/z1YxerrbCENEHycAejVxxyax7ZQVh3Hgoctwg4MA",
+          "duration_seconds": 0.12098649999825284
+        },
+        {
+          "record_id": "record-000016",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$SD59dlY+7dandLKmRR+TXw$RwZiY5ZGucN9uoIH42KdB4ArMXvY7dBv3vqbsELNsE4",
+          "duration_seconds": 0.12150820000533713
+        },
+        {
+          "record_id": "record-000017",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$6WlgB56c1HmXiSPHcjeuRg$/AeAb2/FsgnoXY8jmLPOAnBS77GkfGD4Q3eAYsVGVQs",
+          "duration_seconds": 0.12917430000379682
+        },
+        {
+          "record_id": "record-000018",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$hcUEmnMN1sDn+Eg9e0Li3g$C8Bo3HAAQe07TLU9CsZn+2Efaa3hg/ELt4hgXOvMsHQ",
+          "duration_seconds": 0.12707550000050105
+        },
+        {
+          "record_id": "record-000019",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$5v7YDpnehbcYR1NvabPsGg$ZuUL5K+ixspWO5p9dynqjHGSk9D+FOTiu9So0TGX9KU",
+          "duration_seconds": 0.1221501999971224
+        },
+        {
+          "record_id": "record-000020",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$oyEkq64pFh915BhuPH4YkA$NwC+bZBM5kujuQDQeOOuK+5JkUg557gR3lh3p3ZY7FI",
+          "duration_seconds": 0.1190511000022525
+        },
+        {
+          "record_id": "record-000021",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$V4SncfcAXojLJ+h3oMczvA$Q2O+K929K0x07DI2KoNBwAUNLDuFqVgnRU7GMl/EdOw",
+          "duration_seconds": 0.12123609999980545
+        },
+        {
+          "record_id": "record-000022",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$m3ENlHfInMMZd9P/JFa0yA$HQd4biVZWYv8gksaM/9rEx671L5OgzaABUur7kWDeKA",
+          "duration_seconds": 0.12139249999745516
+        },
+        {
+          "record_id": "record-000023",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$CW4FZYbjLbP287w0lkzwsg$lLnbe1BKpZV9T2C0aeWNEXj70XD3X0+yhEC4Hb+8Q4o",
+          "duration_seconds": 0.11993039999651955
+        },
+        {
+          "record_id": "record-000024",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$oTEfltkHWMCbXdoPOJaKWA$nWRyUrrW3bfQRfstZ5FqnVdd/m76NrVXru0cXxtrEMQ",
+          "duration_seconds": 0.12031879999994999
+        },
+        {
+          "record_id": "record-000025",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$Ao5ZL/xadzyiNCXKfry7CQ$LqQH7PN6fW5s5CSf8Gs6f49+p//B1UwWQdq3bf7X2l0",
+          "duration_seconds": 0.11871399999654386
+        },
+        {
+          "record_id": "record-000026",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$7zOng4J38ry9yAszzThk4Q$myJB2XAvlazy2jyO78clwhZhgVtY+OJAX05CDyIsVV4",
+          "duration_seconds": 0.11884940000163624
+        },
+        {
+          "record_id": "record-000027",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$UmwH1ZRdJWo1ugewzUUN8w$mbeIv/2i+bnL/4IyobtAjJgOFBQYB+GJM+ZTcbBm8rU",
+          "duration_seconds": 0.11976420000428334
+        },
+        {
+          "record_id": "record-000028",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$iymNsgkjV1t4IHsohz7dGw$LSCBoI9ncTyRm8oR3qobYgJvAyCRmxUHnNEYU+WaCMc",
+          "duration_seconds": 0.11968950000300538
+        },
+        {
+          "record_id": "record-000029",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$k4aliQBmu352p5P7ItRCww$ASQGOxPdTgapiW+v7SDbafyf5gTLHLy5KWhK0min0Z4",
+          "duration_seconds": 0.1183554999952321
+        },
+        {
+          "record_id": "record-000030",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$uc85NJYoa+s0/aPDmrhHgg$TqIu+/Yvpd2S1XowEnGP0AWY5d032q4fHfG51GIrx1U",
+          "duration_seconds": 0.11771980000048643
+        },
+        {
+          "record_id": "record-000031",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$CAltM/JwVuqsEz3EWoOW+g$cV6VZV/YhLhouAeXSwkgI+L9fndVZEJhCkISdlQx4Eg",
+          "duration_seconds": 0.12213859999610577
+        },
+        {
+          "record_id": "record-000032",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$eizq0VYBDjpEvHvYeYuvSQ$5hX28CFm3Wyyo3YwwWYCITaIBfmEvDJlxrt4te3tyTA",
+          "duration_seconds": 0.12184960000013234
+        },
+        {
+          "record_id": "record-000033",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$6FV6BHghoDhIibn10B89cw$RzI5J69/y1m+JXgtGWgp0j98QZxnrfTaw5ziRq9h32A",
+          "duration_seconds": 0.11905010000191396
+        },
+        {
+          "record_id": "record-000034",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$WWxHxdQe0/AXYVZBVjJZvw$2Y27bU2ioBQwa327r6cagcMF9OSxXudNJj3tGTE9Ne8",
+          "duration_seconds": 0.11813540000002831
+        },
+        {
+          "record_id": "record-000035",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$YKAIVabrfrugUt2CvwMWNg$14UX7b0swjBxjIM6WgBk6RkoTQiEOipmmS+duQHDGIE",
+          "duration_seconds": 0.11911859999963781
+        },
+        {
+          "record_id": "record-000036",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$O35FhBjZVBUYErJp4PEAyQ$Ttfmz1UrzEi+hGRVJJqVwVHYKJq+ZbFyOjMuzKu7qAs",
+          "duration_seconds": 0.11894440000469331
+        },
+        {
+          "record_id": "record-000037",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$SFOFDU1FFBVuJAsS+ps31w$X6t44r7N7oAtczg2gO9ZkU1fmKS8kNTPhts9hCSYm5I",
+          "duration_seconds": 0.12106959999800893
+        },
+        {
+          "record_id": "record-000038",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$eOJotiAK9N5ly+LcV4/uAA$/2DtsPzwm4sjfYIncpGo13/2y3XHbJcowv6WopiH64Q",
+          "duration_seconds": 0.12096780000138097
+        },
+        {
+          "record_id": "record-000039",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$zHPZN0cb9McqRsDEdAjXYw$nknHkif2IofycGj0MNJ+IFkbOri8cmvSr4sqx3LHY40",
+          "duration_seconds": 0.12790519999543903
+        },
+        {
+          "record_id": "record-000040",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$43VfbYwsIry8Sj9iglLqMA$1oH2KdYW1YMipnxdsikRij0Na3BXiEDabKPZvY0wBYA",
+          "duration_seconds": 0.12665669999842066
+        },
+        {
+          "record_id": "record-000041",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$EkPrWvJNk3Icf2p3nwgz/g$6vUIsLiwlLxHAIa5OodQ3n0hgoKqW0XGRgYUDis4JF8",
+          "duration_seconds": 0.1220298999978695
+        },
+        {
+          "record_id": "record-000042",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$ypvr7sX4T/reqRKBPMVN1w$rEVJIeXFtcDH6XGj4GAss5wxUgDorPUNEmIotl4QcGc",
+          "duration_seconds": 0.1249932999999146
+        },
+        {
+          "record_id": "record-000043",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$rfkBGDYph41vVyKT74ehfw$4E+fbjS4DSqPkPGzNspDw8LbxG9qGzhX0R3CejzLTB0",
+          "duration_seconds": 0.12492419999762205
+        },
+        {
+          "record_id": "record-000044",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$TwbvI6EzdjpstaeynbotdQ$+rXr5dIS0e/kBv9J/Toe8VsKp5chAwp9IxiFMQr/CBU",
+          "duration_seconds": 0.1212530999982846
+        },
+        {
+          "record_id": "record-000045",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$xa6xBFo00Imeyyfm5Zpy/w$BslmY5LIC4El5+mEffiRT3fYnIasHfl8gTD3Dte/2/A",
+          "duration_seconds": 0.1216229999990901
+        },
+        {
+          "record_id": "record-000046",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$+xkN7xfSy2xLIzekhV3+Ww$9/jgkZ0xeMUV+5qmCJpHKu2RIUqEmqV9bodrSKzTSRo",
+          "duration_seconds": 0.12139839999872493
+        },
+        {
+          "record_id": "record-000047",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$hYaUd4CG6eXEks8NOdDomg$5nwISHZV4sgM+rvcYFz//VT7LKBbJe/BY7x/HilItCY",
+          "duration_seconds": 0.12049110000225483
+        },
+        {
+          "record_id": "record-000048",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$O5rwTKGw2n6ZrMYRcrJGtw$BgueFM8ZsUpYEgM+kUDW1nmIaAPOC9KMT1jm6eLHxEA",
+          "duration_seconds": 0.12066739999863785
+        },
+        {
+          "record_id": "record-000049",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$XVGLFOaWG5Y2qT+YydcHJQ$OAOpi0A0eo+1L8cCHt/zApBLtmlanv0dBs6D6svt9Bc",
+          "duration_seconds": 0.11858020000363467
+        },
+        {
+          "record_id": "record-000050",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$E8MJHynsD5UCmhEGjHrUlg$xQusA/+7sQK7mrcrLykgDuZY3t8VUkKalLTT6jjlwZ8",
+          "duration_seconds": 0.11955099999613594
+        },
+        {
+          "record_id": "record-000051",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$34ArEojJH9KEvJx3EhR82Q$pgTQ0tNQlELReknN4jFlObwu8rFW+0g5Pw7oWcuwnFI",
+          "duration_seconds": 0.12036300000181654
+        },
+        {
+          "record_id": "record-000052",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$UAhIA6zq/wMcufbJ0F9eIA$PKIziVvF+thXMACMZLJAcjkM1dZr7nqXUGc6mHOy1IA",
+          "duration_seconds": 0.12214970000059111
+        },
+        {
+          "record_id": "record-000053",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$672HzrjktUnAvxkkCV0m6A$eloYNjlHgHfV+K5PZNVqNgTWr435iNP+wzn16fKvoFg",
+          "duration_seconds": 0.11994730000151321
+        },
+        {
+          "record_id": "record-000054",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$P9mKgwSTGidqgm3ckOSqfg$w3NEvcAK5OKZqlFYOXezBljTA+Oa6Uu+IQPkUzyMacY",
+          "duration_seconds": 0.12004460000025574
+        },
+        {
+          "record_id": "record-000055",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$jCJgHqqfV62xXsE50oAPoQ$cmBcXtjNQJuZaiVdFH0IMxSs/OY1toGsrA/4VWOa83U",
+          "duration_seconds": 0.11549419999937527
+        },
+        {
+          "record_id": "record-000056",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$BA0OeEVcidTv/mjWZw5CRw$Dxs3nxU6uoqsqMhC3Rt6v8kQnuTlXQBODe95B2Rx5T8",
+          "duration_seconds": 0.11469039999792585
+        },
+        {
+          "record_id": "record-000057",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$HRs6MwFINOt5uy9rVwuw8g$JHSC3yUPOlerqznWMnzUhYns1QxJbRybt/m0thgQh1Q",
+          "duration_seconds": 0.11835120000614552
+        },
+        {
+          "record_id": "record-000058",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$b9FNaZg6kWI8MdR3Vw5jjA$qqPe20Vu38qPwzrRx45EwK+sUY9hAa3/09FZztQJI7c",
+          "duration_seconds": 0.11819660000037402
+        },
+        {
+          "record_id": "record-000059",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$l0rCBsR/2bvVMptCSUyYKg$MoR3jXMeqQkgeXDhZGWvoRn3QXs8iDJwqrYVmIDlcZE",
+          "duration_seconds": 0.11886050000612158
+        },
+        {
+          "record_id": "record-000060",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$8G2Iu1z51mbdnkWihV8FUA$CZ5lRYLKZxZPOVxQ/JVawm8HC43NVX+ThhuyM8hyhHg",
+          "duration_seconds": 0.11961970000265865
+        },
+        {
+          "record_id": "record-000061",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$fXPJALKJg2d4XyhyPM4rTA$SJaihhVzBgDeWzzYgn7/OY0jFmZShC2KLg41X4FuB0A",
+          "duration_seconds": 0.11884070000087377
+        },
+        {
+          "record_id": "record-000062",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$SGuX3+CYaF3JtzDnnZLFPQ$0c5kfmtqo6NsgjzedXi4+tK8Q4vecjN3v5MNF8yl76A",
+          "duration_seconds": 0.11939179999899352
+        },
+        {
+          "record_id": "record-000063",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$nqiJVzCFLonAfr2HjoCKSA$m3nj8I7NEVIsPeFK2WIyUZQ3kEoBowoPiShEuU3FSoU",
+          "duration_seconds": 0.11941490000026533
+        },
+        {
+          "record_id": "record-000064",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$JgkEt5L7yfpBKf9WOHfTxw$fghW6G3+SH4W7Huexj0KfuROYl064mD/rwULt0Qu994",
+          "duration_seconds": 0.11957999999867752
+        },
+        {
+          "record_id": "record-000065",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$ojhfl82CbKLdbNcjl+Kdeg$INTfASzo3VLXy/mod3oGuQkmrGLHFA2QZceBBBiM0Xk",
+          "duration_seconds": 0.13820880000275793
+        },
+        {
+          "record_id": "record-000066",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$RkCO63DTzu3Mu1Aed9AqRA$tEINqUn1Oo+kylT5RGZ0/G7vtdmDrEgY3vn33y4AucM",
+          "duration_seconds": 0.14308339999843156
+        },
+        {
+          "record_id": "record-000067",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$7GFrh5tzNmgeJiJvVB2XNA$8Bw2ZNoAsVXaKx35tjY909TQRSgFxX1lUn7Eq+FTR3U",
+          "duration_seconds": 0.15583070000138832
+        },
+        {
+          "record_id": "record-000068",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$haPwiT5DkljSTiNoC8CSJQ$RwkJ4ENp5rGB71Orz52YStikO5FWTBbil9IP3aZvueA",
+          "duration_seconds": 0.17490920000273036
+        },
+        {
+          "record_id": "record-000069",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$atrFVEGdCZ574uz9TIb8mA$ockA39wNZ/gGlcVFv3QEbvFj8P3T9GYnK++fZEqk1mI",
+          "duration_seconds": 0.16130940000584815
+        },
+        {
+          "record_id": "record-000070",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$Go/EiKfcMQLK4CNe+ReWDQ$iQ2wg0Vey54nJuwj0K3ecfRN9ceTP4RyF/tief/pHZk",
+          "duration_seconds": 0.14955929999996442
+        },
+        {
+          "record_id": "record-000071",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$b5cVacSsCxdq66pN0hX6lQ$ZecP4ESwtqg3cgS7FjuftT21CJWmoLKHI8nIMimRC6Q",
+          "duration_seconds": 0.1255038000017521
+        },
+        {
+          "record_id": "record-000072",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$BsEh1ZLUvRXR3fMNpErEYA$+lUD4LWYCmUkA9M6sMQmy8dDUrQc8keaMbc735JMw68",
+          "duration_seconds": 0.12137339999753749
+        },
+        {
+          "record_id": "record-000073",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$ZOGSLNml6yAIaytyARq/Zg$ZrZ43ngffI8CkjH9KYzMlo4dGW/PWtMbMslE2hrC6+o",
+          "duration_seconds": 0.11696919999667443
+        },
+        {
+          "record_id": "record-000074",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$HoWJa405fm+g3TItqxl9Lw$5/w+oBC1uNuPb+L5T7lrSjo5AfFf6d+WcJfMB3emEwY",
+          "duration_seconds": 0.11735830000543501
+        },
+        {
+          "record_id": "record-000075",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$Kl9VVR5w2QlGah9vozMfQA$38IetD0cPyHx8DyIBO0ehSLI3ogJHIjSW8c06Th2twM",
+          "duration_seconds": 0.12138850000337698
+        },
+        {
+          "record_id": "record-000076",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$76HPpP0Aw7VWEV1gqRVoLw$jG5kRWpxb3LiJUGN4PguJzSYzHe4W42I9bkAgY0Koh4",
+          "duration_seconds": 0.12183010000444483
+        },
+        {
+          "record_id": "record-000077",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$aMde9RKZ74znbPtAqhJh+A$1UZ17Gx3DJh4nmzMVzNDGmXQ/DHPjSF9TTiTCNFME4Q",
+          "duration_seconds": 0.11715800000092713
+        },
+        {
+          "record_id": "record-000078",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$49wpdUzF58xDosryn13Dww$risstMG8q+7GTG2TkKqytkf9x49Wm3sPDeqABVI5Cxg",
+          "duration_seconds": 0.11672489999909885
+        },
+        {
+          "record_id": "record-000079",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$/8DtfjbVzDKPRvrpYTS8qQ$MFmXYEr6ba5PBQAM+nvXOndwKuVeq+Bbp02V5oTzrPI",
+          "duration_seconds": 0.11638169999787351
+        },
+        {
+          "record_id": "record-000080",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$ql0+82pW342RmiPD3G3ZSA$JKjXkWfXvn9d0AEiCdVKIFIAFxk9LlpDAovdzLu3KS0",
+          "duration_seconds": 0.11782079999829875
+        },
+        {
+          "record_id": "record-000081",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$gGPeKyGl3l7Xp6gRQ585hw$wNde6QNNJGIl8g2DT1tu1Mqg6B1VB7tspcSFOAjNf0s",
+          "duration_seconds": 0.12396479999733856
+        },
+        {
+          "record_id": "record-000082",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$TZYAWyqvgYpkMmuwvpJyHQ$DZuHOnvvn1OI5//aNWx37r7CS+tstr0vRh514TE+Wm0",
+          "duration_seconds": 0.12181740000232821
+        },
+        {
+          "record_id": "record-000083",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$sGjs2Cz8UmRI3JCxFXgXPw$vjLSpiWDMFDFlMoNfAbdMAcUfZ92vwoqL+QHrsS2jQA",
+          "duration_seconds": 0.12029980000079377
+        },
+        {
+          "record_id": "record-000084",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$gEMUAVJPmL3LyGmD3I6NSQ$BuSf/9b5qhwHlUevR/UPew29i+0YSV0QoFsUGGHx+cM",
+          "duration_seconds": 0.12069550000160234
+        },
+        {
+          "record_id": "record-000085",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$3Hnage8forvtHiBVffEXTA$fgaiAh2f4x3xkCpEbC0fI5JeVxI/34A7nAJru+qkL0w",
+          "duration_seconds": 0.11847789999592351
+        },
+        {
+          "record_id": "record-000086",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$43Gku1SOs4CGxmy7gGKELA$aGPIVXTEGd4pNf7EHdKVOEsvDI/WJHw6H2GUU3ZUYoQ",
+          "duration_seconds": 0.1171503000005032
+        },
+        {
+          "record_id": "record-000087",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$CB7kpwQFt+UQpI5qk1IF7w$R5eiLHlj4EtzousXa4ruRQQqI40guyyxQh5MEmAUSXI",
+          "duration_seconds": 0.1245340999957989
+        },
+        {
+          "record_id": "record-000088",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$hQMnxtUkF4m4ioZgvm4w5w$UL6c/0WqTPqICMCC+RdPx6pm/j3+nIVxDbZtMVfhXn0",
+          "duration_seconds": 0.12592120000044815
+        },
+        {
+          "record_id": "record-000089",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$g1T/b6XQRZAVoVQtxWB6UA$8IPRgedvjtD1us9mmZkSEidyO6lOud8zpx4xjtRQTMQ",
+          "duration_seconds": 0.1227770999976201
+        },
+        {
+          "record_id": "record-000090",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$4dagchh99z3AvSt0UOG7Bw$PbW4AsoBTQY04vWmkHPm0yIe79EGpb6DeEzyDrGDPUo",
+          "duration_seconds": 0.12250659999699565
+        },
+        {
+          "record_id": "record-000091",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$6pZ7ihYkB0d6b7OgmTm/0Q$ymfb05M7PloDrgGRKDF16w1/CgtULs2JEUqzmwzvbt0",
+          "duration_seconds": 0.1214313000018592
+        },
+        {
+          "record_id": "record-000092",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$byCjMCvjAWvDpCvIlkzaOg$sTLwaN9yGSF68IN8YNhQEjZ6eu41jq0nqnRch29ZCFs",
+          "duration_seconds": 0.12120270000013988
+        },
+        {
+          "record_id": "record-000093",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$CAE3GUJzIPZtjCLVaWyXHw$/JK/RpRnd8asxqz55x0M8GQXVufIr0Lzbbwv+rCj/uM",
+          "duration_seconds": 0.1231063000013819
+        },
+        {
+          "record_id": "record-000094",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$GpprWTWcREzY8tCLC9xlfw$BXriL3Ote2vO2nvQ/BrdYjO+6sWUeKbLSvbwq7TRBL8",
+          "duration_seconds": 0.12662640000053216
+        },
+        {
+          "record_id": "record-000095",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$paSPFrzPYnITr80n1OL/Mg$NsX12e3YGyKMjJ3f7cVZbrekL6posgZBsA7AYTYJjsY",
+          "duration_seconds": 0.11736329999985173
+        },
+        {
+          "record_id": "record-000096",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$tS4HM6A2IOw4nEEYhZRLwA$zWuTi4SlrwbtxUxTnc7z8mAkKNGzmF5FDyofvdPQg3I",
+          "duration_seconds": 0.11855919999652542
+        },
+        {
+          "record_id": "record-000097",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$9jbEnfa86eLr2j77Ai6Fvg$50M0ZW4LfKYmM4ZlVOC+WSlZJW1If4aRTLc7/R5pyF0",
+          "duration_seconds": 0.11939900000288617
+        },
+        {
+          "record_id": "record-000098",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$5P1eKsfhOwdIWAH0xpwCgw$+L2PBEbVNQgOsuzzc3G95ELU4lNOWhb9IUuMOwnKNq8",
+          "duration_seconds": 0.12139050000405405
+        },
+        {
+          "record_id": "record-000099",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$HorS7JsGs02sv0KNCoR8og$DDEcvtaMLAwtw8TxQMNsRX80ss5oDaMWT1Xbw84u1Cw",
+          "duration_seconds": 0.12568040000041947
+        },
+        {
+          "record_id": "record-000100",
+          "encoded_hash": "$argon2id$v=19$m=65536,t=3,p=1$YFREVXtqNnUAT5JUldBptw$wqHmaslyxeQFJ3iYqrJEnu2WqoyxrgZp+qUEfpHerPc",
+          "duration_seconds": 0.12437150000187103
+        }
+      ],
+      "metrics": {
+        "workers": 2,
+        "total_records": 100,
+        "duration_seconds": 6.152170000001206,
+        "total_hash_duration_seconds": 12.280462300004729,
+        "throughput": 16.2544,
+        "average_hash_duration_seconds": 0.122805
+      }
+    },
+    "completed_at": "2026-11-28T14:17:05.036004Z"
+  },
+  "duration_seconds": 7.508543399999326,
+  "resources_released": true
+}
